@@ -69,6 +69,8 @@ Microsoft · Jan 2025 · [Verify credential](https://learn.microsoft.com/en-us/u
 
 - **[omarchy_touchpad_manager](https://github.com/FabioCuccaro/omarchy_touchpad_manager)**: Touchpad settings panel for the Omarchy shell: live-tune scrolling, pointer, clicking, gestures and per-app scroll speed on Hyprland, with profiles.
 
+- **[OmArcade](https://github.com/FabioCuccaro/omarcade)**: A mini-games arcade with a hardware-synth look (grey body, dot-matrix display, orange accent, synth sound effects), written in Lua with LÖVE. Pong, Tic Tac Toe, Minesweeper, 2048, Snake, Quatris, Checkers and Connect 4, with a paged launcher, in-app updates and Android support in portrait and landscape. Built as an Omarchy shell plugin.
+
 - **[ugreen_tailscale](https://github.com/FabioCuccaro/ugreen_tailscale)**: Reach your UGREEN NAS (UGOS) from anywhere with Tailscale in Docker: no open ports, no Quick access or UGREENlink. Step-by-step guide and ready-to-paste compose files.
 
 - **[ugreen_immich](https://github.com/FabioCuccaro/ugreen_immich)**: Self-host Immich, a Google Photos alternative, on a UGREEN NAS (UGOS). It reads the photos the UGREEN app already syncs, without copying them, and is reachable only through Tailscale. Ready-to-paste compose and a step-by-step guide.
