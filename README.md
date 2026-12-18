@@ -29,20 +29,20 @@ I turn data and business processes into analytics solutions that people actually
 <p align="center">
 <img src="https://learn.microsoft.com/en-us/fabric/media/fabric-icon.png" height="48" alt="Fabric" title="Fabric" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" height="48" alt="Power BI" title="Power BI" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=excel" height="48" alt="Excel" title="Excel" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=sqlserver" height="48" alt="SQL Server" title="SQL Server" />
+<img src="assets/icons/excel.svg" height="48" alt="Excel" title="Excel" />
+<img src="assets/icons/sqlserver.svg" height="48" alt="SQL Server" title="SQL Server" />
 </p>
 
 **Development & tooling**
 
 <p align="center">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python" height="48" alt="Python" title="Python" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=docker" height="48" alt="Docker" title="Docker" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=githubactions" height="48" alt="GitHub Actions" title="GitHub Actions" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=git" height="48" alt="Git" title="Git" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=github" height="48" alt="GitHub" title="GitHub" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=vscode" height="48" alt="VS Code" title="VS Code" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=claude" height="48" alt="Claude" title="Claude" />
+<img src="assets/icons/python.svg" height="48" alt="Python" title="Python" />
+<img src="assets/icons/docker.svg" height="48" alt="Docker" title="Docker" />
+<img src="assets/icons/githubactions.svg" height="48" alt="GitHub Actions" title="GitHub Actions" />
+<img src="assets/icons/git.svg" height="48" alt="Git" title="Git" />
+<img src="assets/icons/github.svg" height="48" alt="GitHub" title="GitHub" />
+<img src="assets/icons/vscode.svg" height="48" alt="VS Code" title="VS Code" />
+<img src="assets/icons/claude.svg" height="48" alt="Claude" title="Claude" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Visual_Studio_Icon_2022.svg" height="48" alt="Visual Studio" title="Visual Studio" />
 <br/><br/>
 <a href="https://omarchy.org"><img src="https://omarchy.org/brand/omarchy-wordmark.png" height="28" alt="Omarchy" title="Omarchy" /></a>
