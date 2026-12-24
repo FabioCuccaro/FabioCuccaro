@@ -61,28 +61,51 @@ Microsoft · Jan 2025 · [Verify credential](https://learn.microsoft.com/en-us/u
 
 ## 📌 Projects
 
-- **[Cedolì](https://cedoli.it)** ([source](https://github.com/FabioCuccaro/cedoli)): a free app for Windows (and Linux/macOS), currently a trial version still in development, that explains Italian payslips line by line, redoes the math from gross to net, flags the numbers that don't add up and keeps a month-by-month history. It runs fully offline: no account, no cloud, no AI, and the payslips never leave the PC, with step-by-step checks anyone can do to verify it. Python with pdfplumber, pydantic and Jinja2, a local web UI shipped as a single Windows executable, and the tax rules for each year kept in YAML. The source is public so the privacy claims can be checked, but it is not open for reuse.
+**Data & BI**
 
-- **Personal health analytics** (private repo): an end-to-end BI pipeline on my own Oura Ring data. A Python ETL pulls the Oura API v2 (OAuth2) twice a day, keeps the raw JSON and writes one Parquet file per data type; it runs on my NAS from a Docker image that GitHub Actions builds on every push. On top of it: a web dashboard built with Observable Framework and DuckDB-WASM (queries run in the browser) and a Power BI report with a shared date table. The data never leaves my home network.
+- **Tabular Migration Tool** (private repo): Migrates SSAS/AAS Tabular models to Power BI / Fabric semantic models: assessment, rule-based transforms, PBIP/TMDL output, XMLA deploy, gateway binding and refresh. In development. <sub>.NET · C# · TOM · Power BI REST</sub>
+- **[Cedolì](https://cedoli.it)** ([source](https://github.com/FabioCuccaro/cedoli)): A free offline app that explains Italian payslips line by line and redoes the math from gross to net. No account, no cloud, no AI. Trial version, still in development. <sub>Python · pdfplumber · Jinja2</sub>
+- **Personal health analytics** (private repo): End-to-end BI on my Oura Ring data: a Python ETL on my NAS, a browser dashboard with Observable Framework and a Power BI report. <sub>Python · Parquet · DuckDB-WASM · Power BI</sub>
+- **Spending & travel dashboards** (private repos): Monthly budget by category from bank, PayPal and Revolut exports, and a travel timeline built from my own GPS history (countries, cities, heatmap). Both served from the NAS. <sub>Python · pandas · DuckDB · Observable</sub>
 
-- **[omarchy_monitor_manager](https://github.com/FabioCuccaro/omarchy_monitor_manager)**: An Omarchy shell plugin to arrange your displays visually: drag monitors into place with snapping, pick resolution, scale, rotation, VRR and mirroring, try the layout live with an automatic rollback, then save
+**Omarchy & Linux**
 
-- **[omarchy_touchpad_manager](https://github.com/FabioCuccaro/omarchy_touchpad_manager)**: Touchpad settings panel for the Omarchy shell: live-tune scrolling, pointer, clicking, gestures and per-app scroll speed on Hyprland, with profiles.
+- **[omarchy_monitor_manager](https://github.com/FabioCuccaro/omarchy_monitor_manager)**: Arrange your displays visually: drag monitors into place, pick resolution, scale and rotation, try the layout live with automatic rollback. <sub>Hyprland</sub>
+- **[omarchy_touchpad_manager](https://github.com/FabioCuccaro/omarchy_touchpad_manager)**: Live-tune scrolling, pointer, clicking, gestures and per-app scroll speed on Hyprland, with profiles. <sub>Hyprland</sub>
+- **[mac_fan_control](https://github.com/FabioCuccaro/mac_fan_control)**: A bar widget for Intel MacBooks: fan speed, CPU temperature graph and quiet/auto/cool profiles. <sub>mbpfan · Waybar</sub>
 
-- **[OmArcade](https://github.com/FabioCuccaro/omarcade)**: A mini-games arcade with a hardware-synth look (grey body, dot-matrix display, orange accent, synth sound effects), written in Lua with LÖVE. Pong, Tic Tac Toe, Minesweeper, 2048, Snake, Quatris, Checkers and Connect 4, with a paged launcher, in-app updates and Android support in portrait and landscape. Built as an Omarchy shell plugin.
+**Games**
 
-- **[ugreen_tailscale](https://github.com/FabioCuccaro/ugreen_tailscale)**: Reach your UGREEN NAS (UGOS) from anywhere with Tailscale in Docker: no open ports, no Quick access or UGREENlink. Step-by-step guide and ready-to-paste compose files.
+- **[OmArcade](https://github.com/FabioCuccaro/omarcade)**: A retro mini-games console with a grey hardware look, dot-matrix display and synthesized sounds: 15 games, from Pong and Snake to Solitaire, Reversi and Chess Puzzles. <sub>Lua · LÖVE</sub>
+- **[Secret Parliament](https://github.com/FabioCuccaro/secret_parlament)**: A social deduction game in Italian for 5–10 friends, played from the phone. Personal, non-commercial project. <sub>Web · phone</sub>
+- **Liminal** (private repo): A dystopian pixel-art story with time travel: what you change in the past changes the future. In development. <sub>Lua · LÖVE</sub>
 
-- **[ugreen_immich](https://github.com/FabioCuccaro/ugreen_immich)**: Self-host Immich, a Google Photos alternative, on a UGREEN NAS (UGOS). It reads the photos the UGREEN app already syncs, without copying them, and is reachable only through Tailscale. Ready-to-paste compose and a step-by-step guide.
+**Side quests**
+
+- **[Word clock](https://github.com/FabioCuccaro/nixie_clock)**: A clock that tells the time in words, in English or Italian, glowing like a nixie tube. Nothing moves, so it is kind to OLED screens. <sub>Windows · macOS · Linux · web</sub>
+- **[italian_dvorak](https://github.com/FabioCuccaro/italian_dvorak)**: A Dvorak-style keyboard layout designed for Italian, with an open, reproducible method to design and score it. <sub>Python</sub>
+
+**Home lab guides**
+
+- **[ugreen_tailscale](https://github.com/FabioCuccaro/ugreen_tailscale)**: Reach a UGREEN NAS from anywhere with Tailscale in Docker: no open ports, no Quick access. <sub>Docker · Tailscale</sub>
+- **[ugreen_immich](https://github.com/FabioCuccaro/ugreen_immich)**: Self-host Immich, a Google Photos alternative, on a UGREEN NAS, reading the photos the UGREEN app already syncs. <sub>Docker · Immich</sub>
 
 ## 🏠 Home lab
 
 A UGREEN DXP2800 NAS running UGOS, with every service as a Docker Project and nothing exposed to the internet: from outside, everything goes through Tailscale.
 
-- 🔐 **Tailscale**: private access to the NAS from phone and laptops, with no open ports ([guide and compose](https://github.com/FabioCuccaro/ugreen_tailscale))
+- 🔐 **Tailscale**: private access to the NAS from phone and laptops, with HTTPS inside the tailnet and no open ports ([guide and compose](https://github.com/FabioCuccaro/ugreen_tailscale))
 - 🔔 **ntfy**: self-hosted push notifications to my phone, login required, reachable only over Tailscale ([guide](https://github.com/FabioCuccaro/ugreen_tailscale/blob/main/docs/ntfy.md))
-- ❤️ **Health dashboard**: the Oura Ring pipeline and dashboard described in Projects (private repo)
+- 📊 **Dashboards**: Oura health, monthly spending and a GPS travel timeline, described in Projects (private repos)
 - 📸 **Immich**: a self-hosted Google Photos replacement, reading the phone backup the NAS already syncs ([guide and compose](https://github.com/FabioCuccaro/ugreen_immich))
 - 🏋️ **openGym**: a self-hosted workout log with passkey login, served over HTTPS only inside the tailnet
+- 🎲 **Secret Parliament**: the server for the party game, so friends play from their phones
 - 🎬 **Jellyfin** (replacing Plex, with Intel QuickSync hardware transcoding) and **qBittorrent** for media
-- 🧭 **Homepage**: one page linking every service with a live up/down dot, laid out two per row so it fits a phone screen and installed as an app
+- ⚡ **UpSnap**: wakes my Windows PC with Wake-on-LAN, then I reach it with RustDesk over Tailscale
+- 🧭 **Homepage**: one page linking every service with a live up/down dot, installed as an app on the phone
+- 💾 **Backup**: nightly snapshots of every container to a USB disk, plus an encrypted restic copy to Backblaze B2
+
+## 🖥️ Setup
+
+- **Desk**: Omarchy (Arch Linux + Hyprland) as daily driver, dotfiles versioned in a bare git repo
+- **NAS configs**: every compose file and service setting versioned in a private git repo, images built by GitHub Actions
