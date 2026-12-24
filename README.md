@@ -1,88 +1,61 @@
-<p align="center">
-  <img src="nightdevs_combo.gif" width="80%" alt="NightDevs Combo pixel art banner" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Fabio Cuccaro. Associate Manager, Business Analytics &amp; BI. Bologna, Italy"></picture>
 
-<h1 align="center">Hi, I'm Fabio 👋</h1>
-<p align="center"><b>Associate Manager · Business Analytics & BI</b><br>
-I turn data and business processes into analytics solutions that people actually use.</p>
+<p><a href="https://www.linkedin.com/in/fabio-cuccaro-91007487">LinkedIn ↗</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:whisperer100@gmail.com">Email ↗</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://cedoli.it">cedoli.it ↗</a></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/fabio-cuccaro-91007487"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:whisperer100@gmail.com"><img src="https://img.shields.io/badge/Email-F27D0D?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-1-dark.svg"><img src="assets/sec-1-light.svg" alt="01 Work"></picture>
 
-## 🙋 About me
+I lead projects and teams at **Avanade** that deliver analysis and development for data solutions. Before that, eight years in Business Analytics, from ETL developer to project lead, always on BI, data integration and reporting.
 
-- 💼 **Associate Manager at Avanade** (since 2024): I lead projects and teams delivering analysis and development for data solutions
-- 📊 8+ years in Business Analytics, from ETL developer to project lead, always focused on BI, data integration and reporting
-- 🎓 MSc in Management and Information Technology (University of Salerno) and BSc in Computer Science (University of Molise)
-- 📍 Based in Bologna, Italy
-- 🛠️ On the side, I build tools for Linux/Hyprland ([Omarchy](https://omarchy.org)) and tinker with Lua/LÖVE, Strudel and Power BI
-- 🤖 I use Claude Code in my development workflow
+<sub>MSC MANAGEMENT AND INFORMATION TECHNOLOGY, UNIVERSITY OF SALERNO &nbsp;·&nbsp; BSC COMPUTER SCIENCE, UNIVERSITY OF MOLISE</sub>
 
-**Core skills:** Project Management · ETL · Data Modeling · Team Coordination
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-2-dark.svg"><img src="assets/sec-2-light.svg" alt="02 Projects"></picture>
 
-## 🧰 Tech I work with
+**[Cedolì](https://cedoli.it)** &nbsp;<sub>DESKTOP APP · PYTHON · PDFPLUMBER · JINJA2</sub> · [source](https://github.com/FabioCuccaro/cedoli)<br>
+A free offline app that explains Italian payslips line by line and redoes the math from gross to net. No account, no cloud, no AI. Trial version, still in development.
 
-**Data & BI**
+**Personal health analytics** &nbsp;<sub>BI PIPELINE · PYTHON · PARQUET · DUCKDB-WASM · POWER BI</sub><br>
+End-to-end BI on my Oura Ring data: a Python ETL on my NAS, a browser dashboard with Observable Framework and a Power BI report. Private repo.
 
-<p align="center">
-<img src="https://learn.microsoft.com/en-us/fabric/media/fabric-icon.png" height="48" alt="Fabric" title="Fabric" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" height="48" alt="Power BI" title="Power BI" />
-<img src="assets/icons/excel.svg" height="48" alt="Excel" title="Excel" />
-<img src="assets/icons/sqlserver.svg" height="48" alt="SQL Server" title="SQL Server" />
-</p>
+**[omarchy_monitor_manager](https://github.com/FabioCuccaro/omarchy_monitor_manager)** &nbsp;<sub>OMARCHY PLUGIN · HYPRLAND</sub><br>
+Arrange your displays visually: drag monitors into place, pick resolution, scale and rotation, try the layout live with automatic rollback.
 
-**Development & tooling**
+**[omarchy_touchpad_manager](https://github.com/FabioCuccaro/omarchy_touchpad_manager)** &nbsp;<sub>OMARCHY PLUGIN · HYPRLAND</sub><br>
+Live-tune scrolling, pointer, clicking, gestures and per-app scroll speed on Hyprland, with profiles.
 
-<p align="center">
-<img src="assets/icons/python.svg" height="48" alt="Python" title="Python" />
-<img src="assets/icons/docker.svg" height="48" alt="Docker" title="Docker" />
-<img src="assets/icons/githubactions.svg" height="48" alt="GitHub Actions" title="GitHub Actions" />
-<img src="assets/icons/git.svg" height="48" alt="Git" title="Git" />
-<img src="assets/icons/github.svg" height="48" alt="GitHub" title="GitHub" />
-<img src="assets/icons/vscode.svg" height="48" alt="VS Code" title="VS Code" />
-<img src="assets/icons/claude.svg" height="48" alt="Claude" title="Claude" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Visual_Studio_Icon_2022.svg" height="48" alt="Visual Studio" title="Visual Studio" />
-<br/><br/>
-<a href="https://omarchy.org"><img src="https://omarchy.org/brand/omarchy-wordmark.png" height="28" alt="Omarchy" title="Omarchy" /></a>
-</p>
+**[OmArcade](https://github.com/FabioCuccaro/omarcade)** &nbsp;<sub>GAME · LUA · LÖVE</sub><br>
+A mini-games arcade with a hardware-synth look: Pong, Minesweeper, 2048, Snake, Checkers and more, on desktop and Android.
 
-## 🏅 Certifications
+**[ugreen_tailscale](https://github.com/FabioCuccaro/ugreen_tailscale)** &nbsp;<sub>GUIDE · DOCKER · TAILSCALE</sub><br>
+Reach a UGREEN NAS from anywhere with Tailscale in Docker: no open ports, no Quick access.
 
-<a href="https://learn.microsoft.com/en-us/users/fabiocuccaro-9952/credentials/ea86da04af07f9ca">
-  <img src="https://vaclavryska.com/wp-content/uploads/2021/03/microsoft-certified-associate-badge.svg" height="48" align="left" hspace="12" alt="Microsoft Certified: Associate badge" title="Microsoft Certified: Fabric Data Engineer Associate (DP-700)" />
-</a>
+**[ugreen_immich](https://github.com/FabioCuccaro/ugreen_immich)** &nbsp;<sub>GUIDE · DOCKER · IMMICH</sub><br>
+Self-host Immich, a Google Photos alternative, on a UGREEN NAS, reading the photos the UGREEN app already syncs.
 
-**Microsoft Certified: Fabric Data Engineer Associate** (DP-700)<br>
-Microsoft · Jan 2025 · [Verify credential](https://learn.microsoft.com/en-us/users/fabiocuccaro-9952/credentials/ea86da04af07f9ca)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-3-dark.svg"><img src="assets/sec-3-light.svg" alt="03 Home lab"></picture>
 
-<br clear="left"/>
+A UGREEN DXP2800 NAS on UGOS. Every service is a Docker Project and nothing is exposed to the internet: from outside, everything goes through Tailscale.
 
-## 📌 Projects
+| Service | What it does |
+|:--|:--|
+| **tailscale** | private access, no open ports |
+| **ntfy** | push notifications to my phone |
+| **health** | Oura ETL and dashboard |
+| **immich** | Google Photos replacement |
+| **jellyfin** | media server, QuickSync transcoding |
+| **qbittorrent** | downloads |
+| **opengym** | workout log with passkeys |
+| **homepage** | one page for every service |
 
-- **[Cedolì](https://cedoli.it)** ([source](https://github.com/FabioCuccaro/cedoli)): a free app for Windows (and Linux/macOS), currently a trial version still in development, that explains Italian payslips line by line, redoes the math from gross to net, flags the numbers that don't add up and keeps a month-by-month history. It runs fully offline: no account, no cloud, no AI, and the payslips never leave the PC, with step-by-step checks anyone can do to verify it. Python with pdfplumber, pydantic and Jinja2, a local web UI shipped as a single Windows executable, and the tax rules for each year kept in YAML. The source is public so the privacy claims can be checked, but it is not open for reuse.
+<sub>GUIDES AND COMPOSE FILES:</sub> [ugreen_tailscale](https://github.com/FabioCuccaro/ugreen_tailscale) · [ugreen_immich](https://github.com/FabioCuccaro/ugreen_immich)
 
-- **Personal health analytics** (private repo): an end-to-end BI pipeline on my own Oura Ring data. A Python ETL pulls the Oura API v2 (OAuth2) twice a day, keeps the raw JSON and writes one Parquet file per data type; it runs on my NAS from a Docker image that GitHub Actions builds on every push. On top of it: a web dashboard built with Observable Framework and DuckDB-WASM (queries run in the browser) and a Power BI report with a shared date table. The data never leaves my home network.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-4-dark.svg"><img src="assets/sec-4-light.svg" alt="04 Toolbox"></picture>
 
-- **[omarchy_monitor_manager](https://github.com/FabioCuccaro/omarchy_monitor_manager)**: An Omarchy shell plugin to arrange your displays visually: drag monitors into place with snapping, pick resolution, scale, rotation, VRR and mirroring, try the layout live with an automatic rollback, then save
+**Data & BI** &nbsp; Microsoft Fabric · Power BI · SQL Server · Excel<br>
+**Code** &nbsp; Python · Lua/LÖVE · Docker · GitHub Actions · Git<br>
+**Desk** &nbsp; VS Code · Visual Studio · Claude Code · [Omarchy](https://omarchy.org) on Hyprland
 
-- **[omarchy_touchpad_manager](https://github.com/FabioCuccaro/omarchy_touchpad_manager)**: Touchpad settings panel for the Omarchy shell: live-tune scrolling, pointer, clicking, gestures and per-app scroll speed on Hyprland, with profiles.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-5-dark.svg"><img src="assets/sec-5-light.svg" alt="05 Credentials"></picture>
 
-- **[OmArcade](https://github.com/FabioCuccaro/omarcade)**: A mini-games arcade with a hardware-synth look (grey body, dot-matrix display, orange accent, synth sound effects), written in Lua with LÖVE. Pong, Tic Tac Toe, Minesweeper, 2048, Snake, Quatris, Checkers and Connect 4, with a paged launcher, in-app updates and Android support in portrait and landscape. Built as an Omarchy shell plugin.
+**Microsoft Certified: Fabric Data Engineer Associate** (DP-700), January 2025 · [verify ↗](https://learn.microsoft.com/en-us/users/fabiocuccaro-9952/credentials/ea86da04af07f9ca)
 
-- **[ugreen_tailscale](https://github.com/FabioCuccaro/ugreen_tailscale)**: Reach your UGREEN NAS (UGOS) from anywhere with Tailscale in Docker: no open ports, no Quick access or UGREENlink. Step-by-step guide and ready-to-paste compose files.
-
-- **[ugreen_immich](https://github.com/FabioCuccaro/ugreen_immich)**: Self-host Immich, a Google Photos alternative, on a UGREEN NAS (UGOS). It reads the photos the UGREEN app already syncs, without copying them, and is reachable only through Tailscale. Ready-to-paste compose and a step-by-step guide.
-
-## 🏠 Home lab
-
-A UGREEN DXP2800 NAS running UGOS, with every service as a Docker Project and nothing exposed to the internet: from outside, everything goes through Tailscale.
-
-- 🔐 **Tailscale**: private access to the NAS from phone and laptops, with no open ports ([guide and compose](https://github.com/FabioCuccaro/ugreen_tailscale))
-- 🔔 **ntfy**: self-hosted push notifications to my phone, login required, reachable only over Tailscale ([guide](https://github.com/FabioCuccaro/ugreen_tailscale/blob/main/docs/ntfy.md))
-- ❤️ **Health dashboard**: the Oura Ring pipeline and dashboard described in Projects (private repo)
-- 📸 **Immich**: a self-hosted Google Photos replacement, reading the phone backup the NAS already syncs ([guide and compose](https://github.com/FabioCuccaro/ugreen_immich))
-- 🏋️ **openGym**: a self-hosted workout log with passkey login, served over HTTPS only inside the tailnet
-- 🎬 **Jellyfin** (replacing Plex, with Intel QuickSync hardware transcoding) and **qBittorrent** for media
-- 🧭 **Homepage**: one page linking every service with a live up/down dot, laid out two per row so it fits a phone screen and installed as an app
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" alt="Colophon"></picture>
