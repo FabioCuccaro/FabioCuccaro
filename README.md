@@ -8,11 +8,21 @@ I turn data and business processes into analytics solutions that people actually
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-2-dark.svg"><img src="assets/label-2-light.svg" alt="Projects"></picture>
 
+<sub><code># data & bi</code></sub>
+
+`cli · private` **Tabular Migration Tool** <sub>.NET · C# · TOM · Power BI REST</sub><br>
+Migrates SSAS/AAS Tabular models to Power BI / Fabric semantic models: assessment, rule-based transforms, PBIP/TMDL output, XMLA deploy, gateway binding and refresh. In development.
+
 `desktop app` **[Cedolì](https://cedoli.it)** ([source](https://github.com/FabioCuccaro/cedoli)) <sub>Python · pdfplumber · Jinja2</sub><br>
 A free offline app that explains Italian payslips line by line and redoes the math from gross to net. No account, no cloud, no AI. Trial version, still in development.
 
-`bi pipeline` **Personal health analytics** <sub>Python · Parquet · DuckDB-WASM · Power BI</sub><br>
-End-to-end BI on my Oura Ring data: a Python ETL on my NAS, a browser dashboard with Observable Framework and a Power BI report. Private repo.
+`bi pipeline · private` **Personal health analytics** <sub>Python · Parquet · DuckDB-WASM · Power BI</sub><br>
+End-to-end BI on my Oura Ring data: a Python ETL on my NAS, a browser dashboard with Observable Framework and a Power BI report.
+
+`dashboards · private` **Spending & travel dashboards** <sub>Python · pandas · DuckDB · Observable</sub><br>
+Monthly budget by category from bank, PayPal and Revolut exports, and a travel timeline built from my own GPS history (countries, cities, heatmap). Both served from the NAS.
+
+<sub><code># omarchy & linux</code></sub>
 
 `omarchy plugin` **[omarchy_monitor_manager](https://github.com/FabioCuccaro/omarchy_monitor_manager)** <sub>Hyprland</sub><br>
 Arrange your displays visually: drag monitors into place, pick resolution, scale and rotation, try the layout live with automatic rollback.
@@ -20,8 +30,29 @@ Arrange your displays visually: drag monitors into place, pick resolution, scale
 `omarchy plugin` **[omarchy_touchpad_manager](https://github.com/FabioCuccaro/omarchy_touchpad_manager)** <sub>Hyprland</sub><br>
 Live-tune scrolling, pointer, clicking, gestures and per-app scroll speed on Hyprland, with profiles.
 
-`game` **[OmArcade](https://github.com/FabioCuccaro/omarcade)** <sub>Lua · LÖVE</sub><br>
-A mini-games arcade with a hardware-synth look: Pong, Minesweeper, 2048, Snake, Checkers and more, on desktop and Android.
+`omarchy widget` **[mac_fan_control](https://github.com/FabioCuccaro/mac_fan_control)** <sub>mbpfan · Waybar</sub><br>
+A bar widget for Intel MacBooks: fan speed, CPU temperature graph and quiet/auto/cool profiles.
+
+<sub><code># games</code></sub>
+
+`game console` **[OmArcade](https://github.com/FabioCuccaro/omarcade)** <sub>Lua · LÖVE</sub><br>
+A retro mini-games console with a grey hardware look, dot-matrix display and synthesized sounds: 15 games, from Pong and Snake to Solitaire, Reversi and Chess Puzzles.
+
+`party game` **[Secret Parliament](https://github.com/FabioCuccaro/secret_parlament)** <sub>Web · phone</sub><br>
+A social deduction game in Italian for 5–10 friends, played from the phone. Personal, non-commercial project.
+
+`narrative game · private` **Liminal** <sub>Lua · LÖVE</sub><br>
+A dystopian pixel-art story with time travel: what you change in the past changes the future. In development.
+
+<sub><code># side quests</code></sub>
+
+`screensaver` **[Word clock](https://github.com/FabioCuccaro/nixie_clock)** <sub>Windows · macOS · Linux · web</sub><br>
+A clock that tells the time in words, in English or Italian, glowing like a nixie tube. Nothing moves, so it is kind to OLED screens.
+
+`research` **[italian_dvorak](https://github.com/FabioCuccaro/italian_dvorak)** <sub>Python</sub><br>
+A Dvorak-style keyboard layout designed for Italian, with an open, reproducible method to design and score it.
+
+<sub><code># home lab guides</code></sub>
 
 `guide` **[ugreen_tailscale](https://github.com/FabioCuccaro/ugreen_tailscale)** <sub>Docker · Tailscale</sub><br>
 Reach a UGREEN NAS from anywhere with Tailscale in Docker: no open ports, no Quick access.
@@ -43,6 +74,13 @@ Self-host Immich, a Google Photos alternative, on a UGREEN NAS, reading the phot
 <img src="assets/icons/vscode.svg" height="40" alt="VS Code" title="VS Code" />
 <img src="assets/icons/claude.svg" height="40" alt="Claude" title="Claude" />
 </p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-4-dark.svg"><img src="assets/label-4-light.svg" alt="Setup"></picture>
+
+- **Desk**: Omarchy (Arch Linux + Hyprland) as daily driver, dotfiles versioned in a bare git repo
+- **Remote**: Windows PC woken with Wake-on-LAN and reached with RustDesk, only over Tailscale
+- **NAS**: UGREEN DXP2800 (Intel N100) on UGOS, every service a Docker Project, configs versioned in git
+- **Backup**: nightly snapshots to a USB disk plus an encrypted restic copy to Backblaze B2
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/homelab-dark.svg"><img src="assets/homelab-light.svg" alt="docker ps: home lab services, all reachable only through Tailscale"></picture></p>
 
