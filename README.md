@@ -32,6 +32,9 @@ Arrange your displays visually: drag monitors into place, pick resolution, scale
 **[omarchy_touchpad_manager](https://github.com/FabioCuccaro/omarchy_touchpad_manager)** &nbsp;<sub>OMARCHY PLUGIN · HYPRLAND</sub><br>
 Live-tune scrolling, pointer, clicking, gestures and per-app scroll speed on Hyprland, with profiles.
 
+**[UnixLogic MX](https://github.com/FabioCuccaro/unixlogic_mx)** &nbsp;<sub>OMARCHY PLUGIN · RUST · QML · QUICKSHELL</sub><br>
+Manage a Logitech MX Master 3S over Bluetooth, without Solaar or Logi Options+: button actions, thumb gestures, pointer speed, wheel, battery in the bar and a profile for each app. Early version (0.1.0), in English and Italian.
+
 **[mac_fan_control](https://github.com/FabioCuccaro/mac_fan_control)** &nbsp;<sub>OMARCHY WIDGET · MBPFAN · WAYBAR</sub><br>
 A bar widget for Intel MacBooks: fan speed, CPU temperature graph and quiet/auto/cool profiles.
 
