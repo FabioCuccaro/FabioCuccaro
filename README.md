@@ -23,6 +23,7 @@ I turn data and business processes into analytics solutions that people actually
 | <sub>**OMARCHY & LINUX**</sub> | | |
 | **[omarchy_monitor_manager](https://github.com/FabioCuccaro/omarchy_monitor_manager)**<br><sub>Omarchy plugin</sub> | Arrange your displays visually: drag monitors into place, pick resolution, scale and rotation, try the layout live with automatic rollback. | Hyprland |
 | **[omarchy_touchpad_manager](https://github.com/FabioCuccaro/omarchy_touchpad_manager)**<br><sub>Omarchy plugin</sub> | Live-tune scrolling, pointer, clicking, gestures and per-app scroll speed on Hyprland, with profiles. | Hyprland |
+| **[UnixLogic MX](https://github.com/FabioCuccaro/unixlogic_mx)**<br><sub>Omarchy plugin</sub> | Manage a Logitech MX Master 3S over Bluetooth, without Solaar or Logi Options+: button actions, thumb gestures, pointer speed, wheel, battery in the bar and a profile for each app. Early version (0.1.0), in English and Italian. | Rust · QML · Quickshell |
 | **[mac_fan_control](https://github.com/FabioCuccaro/mac_fan_control)**<br><sub>Omarchy widget</sub> | A bar widget for Intel MacBooks: fan speed, CPU temperature graph and quiet/auto/cool profiles. | mbpfan · Waybar |
 | <sub>**GAMES**</sub> | | |
 | **[OmArcade](https://github.com/FabioCuccaro/omarcade)**<br><sub>Game console</sub> | A retro mini-games console with a grey hardware look, dot-matrix display and synthesized sounds: 15 games, from Pong and Snake to Solitaire, Reversi and Chess Puzzles. | Lua · LÖVE |
