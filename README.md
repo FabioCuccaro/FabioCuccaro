@@ -72,6 +72,7 @@ Microsoft · Jan 2025 · [Verify credential](https://learn.microsoft.com/en-us/u
 
 - **[omarchy_monitor_manager](https://github.com/FabioCuccaro/omarchy_monitor_manager)**: Arrange your displays visually: drag monitors into place, pick resolution, scale and rotation, try the layout live with automatic rollback. <sub>Hyprland</sub>
 - **[omarchy_touchpad_manager](https://github.com/FabioCuccaro/omarchy_touchpad_manager)**: Live-tune scrolling, pointer, clicking, gestures and per-app scroll speed on Hyprland, with profiles. <sub>Hyprland</sub>
+- **[UnixLogic MX](https://github.com/FabioCuccaro/unixlogic_mx)**: Manage a Logitech MX Master 3S over Bluetooth, without Solaar or Logi Options+: button actions, thumb gestures, pointer speed, wheel, battery in the bar and a profile for each app. Early version (0.1.0), in English and Italian. <sub>Rust · QML · Quickshell</sub>
 - **[mac_fan_control](https://github.com/FabioCuccaro/mac_fan_control)**: A bar widget for Intel MacBooks: fan speed, CPU temperature graph and quiet/auto/cool profiles. <sub>mbpfan · Waybar</sub>
 
 **Games**
